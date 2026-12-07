@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=1796607143">
+  <link rel="stylesheet" href="style.css?v=1796607410">
 </head>
 <body>
   <canvas id="scene" aria-hidden="true"></canvas>
@@ -75,8 +75,6 @@
     <section id="security" class="panel">
       <h2><span>05</span> Security // Closed on the Network and on the Device</h2>
       <div class="cards"><article class="reveal"><h3>Network encryption</h3><p>End to end AES-256-GCM. The key is derived from a passphrase with PBKDF2-HMAC-SHA256, 310,000 rounds, and is never on the server. The server only sees IP addresses, times and packet sizes.</p></article><article class="reveal"><h3>Data on the device</h3><p>An 8+ character password is asked at every start. Settings, markers, zones, chat, missions and photos are stored encrypted. Fingerprint on Android; auto lock when the app is left.</p></article><article class="reveal"><h3>HOLD TO ZEROIZE</h3><p>Hold the button for 3 seconds on the login page, with no password, to erase chat, photos, missions and the event log. The team key is forgotten; other members&#x27; data is untouched.</p></article></div>
-      <h3 style="margin-top:26px;letter-spacing:2px;text-transform:uppercase;color:var(--accent)">Limits you should know</h3>
-      <div class="tablewrap"><table><tbody><tr><th scope="row">Authentication</th><td>The server does not authenticate users; it still cannot read or forge messages.</td></tr><tr><th scope="row">Trust</th><td>All key holders are trusted equally; callsigns are not verified.</td></tr><tr><th scope="row">Forward secrecy</th><td>None. Change the passphrase if a device is lost.</td></tr><tr><th scope="row">Not encrypted</th><td>Tile cache, imported DTED/SHP files, GPX/GeoJSON exports, camera photos in the gallery, and PDF reports.</td></tr></tbody></table></div>
     </section>
 
     <section id="server" class="panel">
@@ -122,7 +120,7 @@
 
   <dialog id="lightbox"><img alt=""><form method="dialog"><button>✕</button></form></dialog>
   <audio id="theme" src="media/backsound.mp3" loop preload="auto"></audio>
-  <script src="contact.js?v=1796607143"></script>
-  <script src="app.js?v=1796607143"></script>
+  <script src="contact.js?v=1796607410"></script>
+  <script src="app.js?v=1796607410"></script>
 </body>
 </html>
