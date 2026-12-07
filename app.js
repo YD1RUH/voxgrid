@@ -79,6 +79,43 @@
     else if (cfg.email) location.href = `mailto:${cfg.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
   });
 
+
+  // Backsound. Browsers allow sound only after an interaction, so it starts on the first one.
+  // It pauses while the trailer plays.
+  const music = document.getElementById('theme');
+  const button = document.getElementById('music');
+  const slider = document.getElementById('music-vol');
+  const videos = [...document.querySelectorAll('video')];
+  const silent = () => videos.every((v) => v.paused);
+  const load = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
+  const keep = (key, value) => { try { localStorage.setItem(key, value); } catch { /* optional */ } };
+  let wanted = load('music') !== 'off';
+  slider.value = load('music-vol') ?? slider.value;
+  const volume = () => { music.volume = (slider.value / 100) ** 2; };
+  const label = () => {
+    button.setAttribute('aria-pressed', String(wanted));
+    // TAP: the browser is still waiting for a first interaction
+    button.textContent = !wanted ? '♫ OFF' : music.paused && silent() ? '♫ TAP' : '♫ ON';
+  };
+  const sync = () => {
+    if (wanted && silent()) music.play().then(label, label);
+    else music.pause();
+    label();
+  };
+  button.addEventListener('click', () => {
+    if (!(wanted && music.paused && silent())) wanted = !wanted;
+    keep('music', wanted ? 'on' : 'off');
+    sync();
+  });
+  slider.addEventListener('input', () => { keep('music-vol', slider.value); volume(); });
+  const unlock = (e) => {
+    if (e.target !== button && !videos.includes(e.target) && wanted && music.paused) sync();
+  };
+  for (const type of ['pointerup', 'keydown', 'touchend']) addEventListener(type, unlock, { capture: true, passive: true });
+  for (const video of videos) for (const type of ['play', 'pause', 'ended']) video.addEventListener(type, sync);
+  volume();
+  sync();
+
   // background: a grid map with team positions, and packets running along routes
   const canvas = document.getElementById('scene');
   const g = canvas.getContext('2d');

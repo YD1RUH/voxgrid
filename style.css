@@ -36,6 +36,10 @@ h1, h2, h3, .btn, .brand, .sub { font-family: "Chakra Petch", "Segoe UI", sans-s
 .hud nav { display: flex; flex: 1 1 360px; flex-wrap: wrap; justify-content: center; gap: 4px 20px; min-width: 0; font-size: 14px; }
 .hud nav a { text-decoration: none; text-transform: uppercase; color: var(--dim); white-space: nowrap; letter-spacing: 1px; }
 .hud nav a:hover { color: var(--line); }
+.audio { display: flex; align-items: center; gap: 8px; }
+.audio button { font: inherit; font-size: 13px; padding: 3px 10px; color: var(--line); background: transparent; border: 1px solid var(--edge); cursor: pointer; }
+.audio button[aria-pressed="true"] { border-color: var(--line); }
+.audio input { width: 80px; accent-color: var(--line); }
 .langs { display: flex; gap: 4px; }
 .langs a { text-decoration: none; padding: 3px 10px; font-size: 13px; color: var(--dim); border: 1px solid var(--edge); }
 .langs a[aria-current] { color: var(--bg); background: var(--line); border-color: var(--line); }

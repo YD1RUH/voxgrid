@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=1796607143">
 </head>
 <body>
   <canvas id="scene" aria-hidden="true"></canvas>
@@ -23,6 +23,10 @@
   <header class="hud">
     <a class="brand" href="#top"><img src="img/logo.png" alt="" width="28" height="28">VOXGRID</a>
     <nav><a href="#trailer">Trailer</a><a href="#about">Briefing</a><a href="#features">Features</a><a href="#addons">Add-ons</a><a href="#screens">Screens</a><a href="#security">Security</a><a href="#server">Server</a><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <div class="audio">
+      <button type="button" id="music" aria-pressed="true" title="Background music">♫ ON</button>
+      <input type="range" id="music-vol" min="0" max="100" value="35" aria-label="Music volume">
+    </div>
     <div class="langs"><a href="index.html" lang="id">ID</a><a href="index.en.html" lang="en" aria-current="true">EN</a></div>
     <div class="clock"><span id="utc">--:--:--</span> UTC</div>
   </header>
@@ -117,7 +121,8 @@
   <footer>VOXGRID · ENCRYPTED TEAM COMMS · © 2026<br><span style="letter-spacing:0">Map © Esri, Maxar, Earthstar Geographics, OpenStreetMap contributors.</span></footer>
 
   <dialog id="lightbox"><img alt=""><form method="dialog"><button>✕</button></form></dialog>
-  <script src="contact.js"></script>
-  <script src="app.js"></script>
+  <audio id="theme" src="media/backsound.mp3" loop preload="auto"></audio>
+  <script src="contact.js?v=1796607143"></script>
+  <script src="app.js?v=1796607143"></script>
 </body>
 </html>
