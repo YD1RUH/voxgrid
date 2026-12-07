@@ -57,6 +57,11 @@
   const need = document.getElementById('need');
   const warn = document.getElementById('contact-warn');
   if (!cfg.email && !cfg.whatsapp && warn) warn.hidden = false;
+  const direct = document.getElementById('direct');
+  if (direct) {
+    if (cfg.whatsapp) direct.insertAdjacentHTML('beforeend', `<a class="btn alt" href="https://wa.me/${cfg.whatsapp}" target="_blank" rel="noopener">WhatsApp +${cfg.whatsapp}</a>`);
+    if (cfg.email) direct.insertAdjacentHTML('beforeend', `<a class="btn alt" href="mailto:${cfg.email}">${cfg.email}</a>`);
+  }
   document.querySelectorAll('[data-need]').forEach((a) => a.addEventListener('click', () => {
     if (need) need.value = a.dataset.need;
     const pack = a.dataset.pack, field = document.getElementById('message');

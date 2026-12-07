@@ -1,6 +1,6 @@
-// Where "call for price" and "call for demo" go. Fill in at least one of these before publishing.
-// email: address that receives requests. whatsapp: number with country code, digits only (e.g. 628123456789).
+// Where "call for price" and "call for demo" go.
+// email: address that receives requests. whatsapp: number with country code, digits only.
 window.VOXGRID_CONTACT = {
-  email: "",
-  whatsapp: ""
+  email: "vastra.strategis@gmail.com",
+  whatsapp: "6281909090986"
 };
