@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoxGrid // Komunikasi tim terenkripsi dengan peta taktis bersama</title>
+  <meta name="description" content="Satu tim, satu peta, satu kanal tertutup. Posisi, marker, zona, chat, file, suara, dan misi bersama dienkripsi di perangkat. Android, Windows, server sendiri.">
+  <meta name="theme-color" content="#04121b">
+  <meta property="og:title" content="VoxGrid // Komunikasi tim terenkripsi dengan peta taktis bersama">
+  <meta property="og:description" content="Satu tim, satu peta, satu kanal tertutup. Posisi, marker, zona, chat, file, suara, dan misi bersama dienkripsi di perangkat. Android, Windows, server sendiri.">
+  <meta property="og:image" content="media/trailer-poster.jpg">
+  <link rel="alternate" hreflang="id" href="index.html">
+  <link rel="alternate" hreflang="en" href="index.en.html">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="shade" aria-hidden="true"></div>
+  <header class="hud">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="" width="28" height="28">VOXGRID</a>
+    <nav><a href="#trailer">Trailer</a><a href="#about">Ringkasan</a><a href="#features">Fitur</a><a href="#addons">Add-on</a><a href="#screens">Layar</a><a href="#security">Keamanan</a><a href="#server">Server</a><a href="#packages">Paket</a><a href="#faq">FAQ</a><a href="#contact">Kontak</a></nav>
+    <div class="langs"><a href="index.html" lang="id" aria-current="true">ID</a><a href="index.en.html" lang="en">EN</a></div>
+    <div class="clock"><span id="utc">--:--:--</span> UTC</div>
+  </header>
+
+  <div id="top" class="hero">
+    <p class="tag">■ SATU TIM. SATU PETA. SATU KANAL TERTUTUP.</p>
+    <h1>VOX<em>GRID</em></h1>
+    <p class="sub">KOMUNIKASI TIM TERENKRIPSI DENGAN PETA TAKTIS BERSAMA</p>
+    <p class="typed"><span id="typed"></span><span class="cursor">█</span></p>
+    <div class="badges"><span>Android 10+</span><span>Windows 10/11</span><span>Server Windows &amp; Linux</span><span>AES-256-GCM</span></div>
+    <div class="actions"><a class="btn hot" href="#contact" data-need="Minta demo">Minta demo</a><a class="btn" href="#contact" data-need="Minta harga">Minta harga</a><a class="btn alt" href="#features">Lihat fitur</a></div>
+    <p class="scrollhint">▼ UNTUK TIM LAPANGAN, RELAWAN, DAN OPERASI TERTUTUP ▼</p>
+  </div>
+
+  <main>
+    <section id="trailer" class="panel">
+      <h2><span>▶</span> Trailer</h2>
+      <video controls playsinline preload="none" poster="media/trailer-poster.jpg" width="1280" height="720"><source src="media/trailer.mp4" type="video/mp4"></video>
+      <p class="note">Narasi dan teks trailer dalam bahasa Indonesia.</p>
+    </section>
+
+    <div class="stats"><div class="reveal"><b>AES-256-GCM</b><span>Chat, marker, foto, file, zona, posisi, dan suara</span></div><div class="reveal"><b>5 – 500</b><span>Pengguna bersamaan per lisensi server</span></div><div class="reveal"><b>6</b><span>Add-on yang dipasang sesuai misi</span></div><div class="reveal"><b>0</b><span>Data tim yang disimpan di server</span></div></div>
+
+    <section id="about" class="panel">
+      <h2><span>01</span> Ringkasan Misi</h2>
+      <p class="lead">VoxGrid menghubungkan anggota tim lapangan lewat server relay. Setiap anggota membuka aplikasi di Android atau Windows, masuk ke satu room dengan kunci tim yang sama, lalu berbagi posisi, marker, zona, pesan, foto, file, dan suara.</p><p class="lead">Semua data dienkripsi di perangkat sebelum dikirim. Server hanya meneruskan paket: ia tidak menyimpan, membaca, atau memalsukan isinya. Kuncinya tidak pernah ada di server.</p>
+      <dl class="dossier"><div><dt>Platform</dt><dd>Android 10+ (arm64, armv7, x86_64) · Windows 10/11, satu berkas tanpa installer</dd></div><div><dt>Server</dt><dd>Windows atau Linux, satu berkas, terkunci ke satu komputer</dd></div><div><dt>Tampilan</dt><dd>Layar sentuh, landscape, atau panel desktop bergaya ATAK</dd></div><div><dt>Bahasa antarmuka</dt><dd>Inggris</dd></div></dl>
+    </section>
+
+    <section id="features" class="panel">
+      <h2><span>02</span> Sistem Inti // Termasuk di Setiap Lisensi</h2>
+      <div class="cards"><article class="reveal"><h3>Peta taktis</h3><p>Basemap, geser, zoom, putar, kompas, lapisan vektor (SHP, GeoJSON, KML, GPX, .osm.pbf), ukur jarak, koordinat MGRS / DD / DMS.</p></article><article class="reveal"><h3>Marker dan zona</h3><p>8 jenis marker, zona polygon, rectangle, circle, dan line dengan gaya sendiri, alarm masuk dan keluar, MOVE, berbagi ke anggota atau misi.</p></article><article class="reveal"><h3>Chat, foto, dan file<span class=new>BARU</span></h3><p>Chat misi dan pribadi, foto, kirim marker atau zona, antrean saat offline. Kirim file sampai 10 MB di COMMS.</p></article><article class="reveal"><h3>Misi bersama</h3><p>Marker dan zona tersinkron otomatis, izin pemilik, KICK, serahkan kepemilikan ke anggota lain dengan konfirmasi.</p></article><article class="reveal"><h3>SOS dan operator</h3><p>Alarm SOS ke anggota misi, juga saat ponsel terkunci. Daftar operator dan kunci peta ke anggota.</p></article><article class="reveal"><h3>Jejak perjalanan<span class=new>BARU</span></h3><p>Journey log tergambar di peta seperti jejak kaki, bukan garis tebal.</p></article><article class="reveal"><h3>Keamanan perangkat</h3><p>Login kata sandi, data lokal terenkripsi, sidik jari, dan HOLD TO ZEROIZE tahan 3 detik.</p></article><article class="reveal"><h3>Server relay</h3><p>Ringan, tanpa data tersimpan, Windows dan Linux, lisensi per komputer dengan tier 5 sampai 500 pengguna.</p></article></div>
+    </section>
+
+    <section id="addons" class="panel">
+      <h2><span>03</span> Add-on // Tambahkan Hanya yang Dibutuhkan Misi</h2>
+      <div class="addons"><article class="addon reveal"><div><span class="no">ADD-ON 01</span><h3>Navigasi Offline</h3><p>Arahkan tim lewat jalan, bahkan tanpa internet.</p><ul><li>Mode DRIVE dan WALK dengan banner belokan, suara, sisa jarak, dan ETA</li><li>Rute ulang otomatis bila keluar jalur</li><li>Jalan dari SHP, GeoJSON, atau .osm.pbf; peta tersimpan untuk mode offline</li><li>Ikuti anggota tim yang sedang bergerak</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/nav.jpg" width="1284" height="821" alt="Navigasi aktif"><figcaption>Navigasi aktif</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 02</span><h3>Medan 3D</h3><p>Pahami tanah sebelum bergerak.</p><ul><li>Tampilan 3D, profil elevasi A-B, dan garis pandang</li><li>Heatmap elevasi dan kontur 10 / 25 / 50 / 100 / 250 m</li><li>Dari data DTED milik Anda (tidak disertakan)</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/3d.jpg" width="1284" height="821" alt="Tampilan 3D dengan relief DTED"><figcaption>Tampilan 3D dengan relief DTED</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 03</span><h3>AR Taktis</h3><p>Bidik dan tandai target lewat kamera ponsel.</p><ul><li>Crosshair, gauge sudut dan zoom cubit, serta rentang jarak dengan DTED</li><li>SIGHT, MARK FIX, MARK TARGET, perpotongan garis bidik, resection</li><li>Hanya di Android; Windows memakai SIGHT manual di peta</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/sight.jpg" width="1284" height="821" alt="Perpotongan dua garis bidik"><figcaption>Perpotongan dua garis bidik</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 04</span><h3>PTT</h3><p>Suara tim langsung di jaringan yang sama.</p><ul><li>Push-to-talk per misi atau langsung ke satu anggota</li><li>Opus terenkripsi AES-256-GCM</li><li>Daftar operator dengan jarak dan arah</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/operator.jpg" width="1284" height="821" alt="Daftar operator dan tombol PTT"><figcaption>Daftar operator dan tombol PTT</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 05</span><h3>Streaming</h3><p>Lihat apa yang dilihat anggota di lapangan.</p><ul><li>Video H.264 dari kamera ponsel ke desktop</li><li>Rekam .mp4, tampil di peta, tautan M3U8</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/stream.jpg" width="1284" height="821" alt="Streaming kamera ke desktop"><figcaption>Streaming kamera ke desktop</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 06</span><h3>Laporan Operasi</h3><p>Dokumentasi misi dalam satu PDF.</p><ul><li>Peserta, misi, peta, koordinat, dan linimasa chat</li><li>REPORT PDF dan SHARE REPORT dari halaman COMMS</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/comms.jpg" width="1284" height="821" alt="COMMS dan laporan PDF"><figcaption>COMMS dan laporan PDF</figcaption></figure></article></div>
+    </section>
+
+    <section id="screens" class="panel">
+      <h2><span>04</span> Arsip Layar // Tangkapan Nyata</h2>
+      <div class="grid shots"><figure class="reveal"><img loading="lazy" data-zoom src="img/map.jpg" width="1284" height="821" alt="Peta taktis"><figcaption>Peta taktis</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/marker.jpg" width="1284" height="821" alt="Kartu marker"><figcaption>Kartu marker</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/zones.jpg" width="1284" height="821" alt="Halaman zona"><figcaption>Halaman zona</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/mission.jpg" width="1284" height="821" alt="Misi bersama"><figcaption>Misi bersama</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/dir.jpg" width="1284" height="821" alt="Arah ke titik"><figcaption>Arah ke titik</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/los.jpg" width="1284" height="821" alt="Garis pandang A-B"><figcaption>Garis pandang A-B</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/heat.jpg" width="1284" height="821" alt="Heatmap elevasi"><figcaption>Heatmap elevasi</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/contour.jpg" width="1284" height="821" alt="Kontur 100 m"><figcaption>Kontur 100 m</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/measure.jpg" width="1284" height="821" alt="Ukur jarak"><figcaption>Ukur jarak</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/sys.jpg" width="1284" height="821" alt="Halaman sistem"><figcaption>Halaman sistem</figcaption></figure></div>
+      <p class="note">Data contoh. Peta © Esri, Maxar, Earthstar Geographics. Tampilan AR dan streaming kamera hanya berjalan di Android.</p>
+    </section>
+
+    <section id="security" class="panel">
+      <h2><span>05</span> Keamanan // Tertutup di Jaringan dan di Perangkat</h2>
+      <div class="cards"><article class="reveal"><h3>Enkripsi jaringan</h3><p>AES-256-GCM ujung ke ujung. Kunci diturunkan dari passphrase lewat PBKDF2-HMAC-SHA256 310.000 putaran dan tidak pernah ada di server. Server hanya melihat alamat IP, waktu, dan ukuran paket.</p></article><article class="reveal"><h3>Data di perangkat</h3><p>Kata sandi 8+ karakter diminta tiap start. Pengaturan, marker, zona, chat, misi, dan foto disimpan terenkripsi. Sidik jari di Android; kunci otomatis saat aplikasi ditutup.</p></article><article class="reveal"><h3>HOLD TO ZEROIZE</h3><p>Tahan tombol 3 detik di halaman login, tanpa kata sandi, untuk menghapus chat, foto, misi, dan log kejadian. Kunci tim dilupakan; data anggota lain tidak tersentuh.</p></article></div>
+      <h3 style="margin-top:26px;letter-spacing:2px;text-transform:uppercase;color:var(--accent)">Batasan yang perlu Anda tahu</h3>
+      <div class="tablewrap"><table><tbody><tr><th scope="row">Autentikasi</th><td>Server tidak mengautentikasi pengguna; ia tetap tidak dapat membaca atau memalsukan pesan.</td></tr><tr><th scope="row">Kepercayaan</th><td>Semua pemegang kunci dipercaya setara; callsign tidak diverifikasi.</td></tr><tr><th scope="row">Forward secrecy</th><td>Tidak ada. Ganti passphrase bila perangkat hilang.</td></tr><tr><th scope="row">Tidak terenkripsi</th><td>Cache tile, berkas DTED/SHP impor, ekspor GPX/GeoJSON, foto kamera di galeri, dan laporan PDF.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="server" class="panel">
+      <h2><span>06</span> Server Relay // Ringan dan Terkunci ke Satu Komputer</h2>
+      <p class="lead">Satu berkas program untuk Windows atau Linux (biner static x86_64 tanpa pustaka, plus skrip systemd). Port TCP 7443 untuk pesan dan 7444 untuk suara. Server juga bisa dijalankan dari aplikasi di perangkat sendiri.</p><p class="lead">Lisensi terikat ke satu komputer dan menentukan jumlah pengguna bersamaan. Server menolak koneksi di atas batas itu. Relay tidak pernah melihat isi data pengguna.</p>
+      <div class="tablewrap"><table><thead><tr><th>Tier</th><th>Minimum</th><th>Rekomendasi</th></tr></thead><tbody><tr><td>5 pengguna</td><td>1 vCPU · 1 GB · 5 Mbps</td><td>2 vCPU · 4 GB · 50 Mbps</td></tr><tr><td>10 pengguna</td><td>1 vCPU · 1 GB · 5 Mbps</td><td>2 vCPU · 4 GB · 100 Mbps</td></tr><tr><td>25 pengguna</td><td>1 vCPU · 1 GB · 10 Mbps</td><td>2 vCPU · 4 GB · 250 Mbps</td></tr><tr><td>50 pengguna</td><td>1 vCPU · 2 GB · 20 Mbps</td><td>2 vCPU · 4 GB · 500 Mbps</td></tr><tr><td>100 pengguna</td><td>2 vCPU · 2 GB · 50 Mbps</td><td>4 vCPU · 8 GB · 1 Gbps</td></tr><tr><td>250 pengguna</td><td>2 vCPU · 2 GB · 100 Mbps</td><td>4 vCPU · 8 GB · 2,5 Gbps</td></tr><tr><td>500 pengguna</td><td>2 vCPU · 4 GB · 250 Mbps</td><td>8 vCPU · 16 GB · 10 Gbps</td></tr></tbody></table></div>
+      <p class="note">Rekomendasi dihitung untuk kasus terburuk: semua pengguna terhubung, hingga 10 pengguna mengirim foto 3 MB bersamaan, suara dan posisi tetap berjalan. Uji beban: 100 pengguna (p95 0,5 dtk), 250 pengguna (3,5 dtk), 500 pengguna (14,4 dtk); semuanya lulus.</p>
+    </section>
+
+    <section id="packages" class="panel">
+      <h2><span>07</span> Paket // Hubungi Kami untuk Harga</h2>
+      <p class="lead">Harga disesuaikan dengan jumlah pengguna, add-on, dan kebutuhan server. Tidak ada harga tayang di halaman ini: minta penawaran atau jadwalkan demo.</p>
+      <div class="tiers"><article class="reveal"><h3>Inti</h3><div class="price">Hubungi untuk harga</div><ul><li>Peta taktis, marker, zona</li><li>Chat, foto, file sampai 10 MB</li><li>Misi bersama, SOS, operator</li><li>Keamanan perangkat</li></ul><a class="btn" href="#contact" data-need="Minta harga" data-pack="Inti">Minta harga</a></article><article class="reveal pick"><h3>Inti + Add-on</h3><div class="price">Hubungi untuk harga</div><ul><li>Semua sistem inti</li><li>Pilih dari 6 add-on: Navigasi Offline, Medan 3D, AR Taktis, PTT, Streaming, Laporan Operasi</li><li>Disesuaikan dengan misi Anda</li></ul><a class="btn hot" href="#contact" data-need="Minta harga" data-pack="Inti + Add-on">Minta harga</a></article><article class="reveal"><h3>Server dan lisensi</h3><div class="price">Hubungi untuk harga</div><ul><li>Server relay Windows atau Linux</li><li>Tier 5 sampai 500 pengguna</li><li>Lisensi per komputer, bantuan pemasangan</li></ul><a class="btn" href="#contact" data-need="Minta harga" data-pack="Server dan lisensi">Minta harga</a></article><article class="reveal"><h3>Demo langsung</h3><div class="price">Sesuai jadwal</div><ul><li>Peragaan fitur bersama tim Anda</li><li>Uji dengan data dan skenario sendiri</li><li>Diskusi kebutuhan server</li></ul><a class="btn" href="#contact" data-need="Minta demo" data-pack="Demo langsung">Minta demo</a></article></div>
+    </section>
+
+    <section id="faq" class="panel">
+      <h2><span>08</span> Pertanyaan Umum</h2>
+      <details class="reveal"><summary>Apakah server bisa membaca pesan kami?</summary><p>Tidak. Semua data dienkripsi di perangkat dengan kunci tim yang tidak pernah dikirim ke server. Server hanya meneruskan paket dan melihat alamat IP, waktu, dan ukuran paket.</p></details><details class="reveal"><summary>Perlu internet?</summary><p>Pesan antar anggota lewat server relay, jadi perlu jaringan ke server yang bisa berupa jaringan lokal. Peta, rute, dan medan bisa dipakai offline dari data yang sudah disimpan di perangkat.</p></details><details class="reveal"><summary>Apakah data DTED, jalan, dan peta disertakan?</summary><p>Tidak. Data DTED dan lapisan jalan (SHP, GeoJSON, .osm.pbf) disiapkan pengguna. Basemap daring memerlukan internet kecuali sudah disimpan untuk mode offline.</p></details><details class="reveal"><summary>Apakah ada versi iOS atau Linux desktop?</summary><p>Aplikasi tersedia untuk Android 10+ dan Windows 10/11. Linux hanya untuk server. Kamera AR dan pengiriman streaming hanya di Android.</p></details><details class="reveal"><summary>Bagaimana lisensi server bekerja?</summary><p>Pelanggan menjalankan perintah untuk mendapatkan hardware ID komputer, mengirimnya ke kami, dan menerima satu baris lisensi. Lisensi mengikat satu komputer dan batas pengguna. Memindahkan server berarti lisensi baru dari hardware ID baru.</p></details><details class="reveal"><summary>Apakah ada berkas unduhan di situs ini?</summary><p>Tidak. Aplikasi dan server diberikan setelah penawaran atau demo disepakati.</p></details>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2><span>09</span> Kontak // Harga dan Demo</h2>
+      <p class="lead">Isi formulir singkat ini. Permintaan Anda dikirim lewat email atau WhatsApp kami.</p>
+      <p class="warn" id="contact-warn" hidden>Kontak belum diatur. Isi email atau WhatsApp di contact.js sebelum situs dipublikasikan.</p>
+      <form id="request">
+        <div class="row">
+          <label>Nama<input name="name" required autocomplete="name"></label>
+          <label>Organisasi<input name="org" autocomplete="organization"></label>
+        </div>
+        <div class="row">
+          <label>Email atau nomor WhatsApp<input name="reach" required></label>
+          <label>Perkiraan jumlah pengguna<input name="users" inputmode="numeric"></label>
+        </div>
+        <label>Kebutuhan<select name="need" id="need"><option>Minta demo</option><option>Minta harga</option></select></label>
+        <label>Pesan (opsional)<textarea name="message" id="message"></textarea></label>
+        <div class="actions" style="margin-top:0"><button class="btn hot" type="submit">Kirim permintaan</button></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>VOXGRID · KOMUNIKASI TIM TERENKRIPSI · © 2026<br><span style="letter-spacing:0">Peta © Esri, Maxar, Earthstar Geographics, OpenStreetMap contributors.</span></footer>
+
+  <dialog id="lightbox"><img alt=""><form method="dialog"><button>✕</button></form></dialog>
+  <script src="contact.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

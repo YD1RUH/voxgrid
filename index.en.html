@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VoxGrid // Encrypted team comms with a shared tactical map</title>
+  <meta name="description" content="One team. One map. One closed channel. Positions, markers, zones, chat, files, voice and shared missions are encrypted on the device. Android, Windows, your own server.">
+  <meta name="theme-color" content="#04121b">
+  <meta property="og:title" content="VoxGrid // Encrypted team comms with a shared tactical map">
+  <meta property="og:description" content="One team. One map. One closed channel. Positions, markers, zones, chat, files, voice and shared missions are encrypted on the device. Android, Windows, your own server.">
+  <meta property="og:image" content="media/trailer-poster.jpg">
+  <link rel="alternate" hreflang="id" href="index.html">
+  <link rel="alternate" hreflang="en" href="index.en.html">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="shade" aria-hidden="true"></div>
+  <header class="hud">
+    <a class="brand" href="#top"><img src="img/logo.png" alt="" width="28" height="28">VOXGRID</a>
+    <nav><a href="#trailer">Trailer</a><a href="#about">Briefing</a><a href="#features">Features</a><a href="#addons">Add-ons</a><a href="#screens">Screens</a><a href="#security">Security</a><a href="#server">Server</a><a href="#packages">Packages</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <div class="langs"><a href="index.html" lang="id">ID</a><a href="index.en.html" lang="en" aria-current="true">EN</a></div>
+    <div class="clock"><span id="utc">--:--:--</span> UTC</div>
+  </header>
+
+  <div id="top" class="hero">
+    <p class="tag">■ ONE TEAM. ONE MAP. ONE CLOSED CHANNEL.</p>
+    <h1>VOX<em>GRID</em></h1>
+    <p class="sub">ENCRYPTED TEAM COMMS WITH A SHARED TACTICAL MAP</p>
+    <p class="typed"><span id="typed"></span><span class="cursor">█</span></p>
+    <div class="badges"><span>Android 10+</span><span>Windows 10/11</span><span>Windows &amp; Linux server</span><span>AES-256-GCM</span></div>
+    <div class="actions"><a class="btn hot" href="#contact" data-need="Call for demo">Call for demo</a><a class="btn" href="#contact" data-need="Call for price">Call for price</a><a class="btn alt" href="#features">See features</a></div>
+    <p class="scrollhint">▼ FOR FIELD TEAMS, VOLUNTEERS AND CLOSED OPERATIONS ▼</p>
+  </div>
+
+  <main>
+    <section id="trailer" class="panel">
+      <h2><span>▶</span> Trailer</h2>
+      <video controls playsinline preload="none" poster="media/trailer-poster.jpg" width="1280" height="720"><source src="media/trailer.mp4" type="video/mp4"></video>
+      <p class="note">The trailer narration and captions are in Indonesian.</p>
+    </section>
+
+    <div class="stats"><div class="reveal"><b>AES-256-GCM</b><span>Chat, markers, photos, files, zones, positions and voice</span></div><div class="reveal"><b>5 – 500</b><span>Simultaneous users per server licence</span></div><div class="reveal"><b>6</b><span>Add-ons, installed to suit the mission</span></div><div class="reveal"><b>0</b><span>Team data stored on the server</span></div></div>
+
+    <section id="about" class="panel">
+      <h2><span>01</span> Mission Briefing</h2>
+      <p class="lead">VoxGrid connects field team members through a relay server. Each member opens the app on Android or Windows, joins one room with the same team key, and shares positions, markers, zones, messages, photos, files and voice.</p><p class="lead">All data is encrypted on the device before it is sent. The server only passes packets on: it does not store, read or forge their content. The key is never on the server.</p>
+      <dl class="dossier"><div><dt>Platform</dt><dd>Android 10+ (arm64, armv7, x86_64) · Windows 10/11, one file, no installer</dd></div><div><dt>Server</dt><dd>Windows or Linux, one file, locked to one computer</dd></div><div><dt>Layout</dt><dd>Touch screen, landscape, or an ATAK style desktop panel</dd></div><div><dt>Interface language</dt><dd>English</dd></div></dl>
+    </section>
+
+    <section id="features" class="panel">
+      <h2><span>02</span> Core System // In Every Licence</h2>
+      <div class="cards"><article class="reveal"><h3>Tactical map</h3><p>Basemaps, pan, zoom, rotate, compass, vector layers (SHP, GeoJSON, KML, GPX, .osm.pbf), distance measuring, MGRS / DD / DMS coordinates.</p></article><article class="reveal"><h3>Markers and zones</h3><p>8 marker types, polygon, rectangle, circle and line zones with their own style, entry and exit alarms, MOVE, sharing to a member or a mission.</p></article><article class="reveal"><h3>Chat, photos and files<span class=new>NEW</span></h3><p>Mission and private chat, photos, sending markers or zones, queue while offline. Send files up to 10 MB in COMMS.</p></article><article class="reveal"><h3>Shared missions</h3><p>Markers and zones sync automatically, owner approval, KICK, hand ownership to another member with a confirmation.</p></article><article class="reveal"><h3>SOS and operator</h3><p>SOS alarm to mission members, also when the phone is locked. Operator list and a map lock onto a member.</p></article><article class="reveal"><h3>Journey log<span class=new>NEW</span></h3><p>The journey log is drawn on the map like footprints, not a heavy line.</p></article><article class="reveal"><h3>Device security</h3><p>Password login, encrypted local data, fingerprint, and HOLD TO ZEROIZE for 3 seconds.</p></article><article class="reveal"><h3>Relay server</h3><p>Light, stores nothing, Windows and Linux, one licence per computer with tiers from 5 to 500 users.</p></article></div>
+    </section>
+
+    <section id="addons" class="panel">
+      <h2><span>03</span> Add-ons // Add Only What the Mission Needs</h2>
+      <div class="addons"><article class="addon reveal"><div><span class="no">ADD-ON 01</span><h3>Offline Navigation</h3><p>Guide the team along roads, even with no internet.</p><ul><li>DRIVE and WALK with a turn banner, voice, distance left and ETA</li><li>Automatic rerouting when off the route</li><li>Roads from SHP, GeoJSON or .osm.pbf; saved maps for offline mode</li><li>Follow a team member on the move</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/nav.jpg" width="1284" height="821" alt="Active navigation"><figcaption>Active navigation</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 02</span><h3>3D Terrain</h3><p>Understand the ground before you move.</p><ul><li>3D view, A-B elevation profile and line of sight</li><li>Elevation heatmap and 10 / 25 / 50 / 100 / 250 m contours</li><li>From your own DTED data (not included)</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/3d.jpg" width="1284" height="821" alt="3D view with DTED relief"><figcaption>3D view with DTED relief</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 03</span><h3>Tactical AR</h3><p>Aim and mark targets through the phone camera.</p><ul><li>Crosshair, angle and pinch zoom gauges, and ground range with DTED</li><li>SIGHT, MARK FIX, MARK TARGET, sight line intersection, resection</li><li>Android only; Windows uses manual SIGHT on the map</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/sight.jpg" width="1284" height="821" alt="Intersection of two sight lines"><figcaption>Intersection of two sight lines</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 04</span><h3>PTT</h3><p>Live team voice on the same network.</p><ul><li>Push-to-talk per mission or straight to one member</li><li>Opus encrypted with AES-256-GCM</li><li>Operator list with distance and bearing</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/operator.jpg" width="1284" height="821" alt="Operator list and the PTT button"><figcaption>Operator list and the PTT button</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 05</span><h3>Streaming</h3><p>See what a member in the field sees.</p><ul><li>H.264 video from a phone camera to the desktop</li><li>Record .mp4, show on the map, M3U8 link</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/stream.jpg" width="1284" height="821" alt="Camera stream to the desktop"><figcaption>Camera stream to the desktop</figcaption></figure></article><article class="addon reveal"><div><span class="no">ADD-ON 06</span><h3>Operation Report</h3><p>Mission documentation in one PDF.</p><ul><li>Participants, mission, map, coordinates and the chat timeline</li><li>REPORT PDF and SHARE REPORT from the COMMS page</li></ul></div><figure class="shot"><img loading="lazy" data-zoom src="img/comms.jpg" width="1284" height="821" alt="COMMS and the PDF report"><figcaption>COMMS and the PDF report</figcaption></figure></article></div>
+    </section>
+
+    <section id="screens" class="panel">
+      <h2><span>04</span> Recon Archive // Real Captures</h2>
+      <div class="grid shots"><figure class="reveal"><img loading="lazy" data-zoom src="img/map.jpg" width="1284" height="821" alt="Tactical map"><figcaption>Tactical map</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/marker.jpg" width="1284" height="821" alt="Marker card"><figcaption>Marker card</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/zones.jpg" width="1284" height="821" alt="Zones page"><figcaption>Zones page</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/mission.jpg" width="1284" height="821" alt="Shared mission"><figcaption>Shared mission</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/dir.jpg" width="1284" height="821" alt="Directions to a point"><figcaption>Directions to a point</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/los.jpg" width="1284" height="821" alt="A-B line of sight"><figcaption>A-B line of sight</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/heat.jpg" width="1284" height="821" alt="Elevation heatmap"><figcaption>Elevation heatmap</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/contour.jpg" width="1284" height="821" alt="100 m contours"><figcaption>100 m contours</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/measure.jpg" width="1284" height="821" alt="Measure distance"><figcaption>Measure distance</figcaption></figure><figure class="reveal"><img loading="lazy" data-zoom src="img/sys.jpg" width="1284" height="821" alt="System page"><figcaption>System page</figcaption></figure></div>
+      <p class="note">Sample data. Map © Esri, Maxar, Earthstar Geographics. AR and camera streaming run on Android only.</p>
+    </section>
+
+    <section id="security" class="panel">
+      <h2><span>05</span> Security // Closed on the Network and on the Device</h2>
+      <div class="cards"><article class="reveal"><h3>Network encryption</h3><p>End to end AES-256-GCM. The key is derived from a passphrase with PBKDF2-HMAC-SHA256, 310,000 rounds, and is never on the server. The server only sees IP addresses, times and packet sizes.</p></article><article class="reveal"><h3>Data on the device</h3><p>An 8+ character password is asked at every start. Settings, markers, zones, chat, missions and photos are stored encrypted. Fingerprint on Android; auto lock when the app is left.</p></article><article class="reveal"><h3>HOLD TO ZEROIZE</h3><p>Hold the button for 3 seconds on the login page, with no password, to erase chat, photos, missions and the event log. The team key is forgotten; other members&#x27; data is untouched.</p></article></div>
+      <h3 style="margin-top:26px;letter-spacing:2px;text-transform:uppercase;color:var(--accent)">Limits you should know</h3>
+      <div class="tablewrap"><table><tbody><tr><th scope="row">Authentication</th><td>The server does not authenticate users; it still cannot read or forge messages.</td></tr><tr><th scope="row">Trust</th><td>All key holders are trusted equally; callsigns are not verified.</td></tr><tr><th scope="row">Forward secrecy</th><td>None. Change the passphrase if a device is lost.</td></tr><tr><th scope="row">Not encrypted</th><td>Tile cache, imported DTED/SHP files, GPX/GeoJSON exports, camera photos in the gallery, and PDF reports.</td></tr></tbody></table></div>
+    </section>
+
+    <section id="server" class="panel">
+      <h2><span>06</span> Relay Server // Light and Locked to One Computer</h2>
+      <p class="lead">One program file for Windows or Linux (static x86_64 binary with no libraries, plus a systemd script). TCP port 7443 for messages and 7444 for voice. The server can also run from the app on your own device.</p><p class="lead">The licence is bound to one computer and sets how many users may be connected at once. Connections above the limit are refused. The relay never sees what users send.</p>
+      <div class="tablewrap"><table><thead><tr><th>Tier</th><th>Minimum</th><th>Recommended</th></tr></thead><tbody><tr><td>5 users</td><td>1 vCPU · 1 GB · 5 Mbps</td><td>2 vCPU · 4 GB · 50 Mbps</td></tr><tr><td>10 users</td><td>1 vCPU · 1 GB · 5 Mbps</td><td>2 vCPU · 4 GB · 100 Mbps</td></tr><tr><td>25 users</td><td>1 vCPU · 1 GB · 10 Mbps</td><td>2 vCPU · 4 GB · 250 Mbps</td></tr><tr><td>50 users</td><td>1 vCPU · 2 GB · 20 Mbps</td><td>2 vCPU · 4 GB · 500 Mbps</td></tr><tr><td>100 users</td><td>2 vCPU · 2 GB · 50 Mbps</td><td>4 vCPU · 8 GB · 1 Gbps</td></tr><tr><td>250 users</td><td>2 vCPU · 2 GB · 100 Mbps</td><td>4 vCPU · 8 GB · 2.5 Gbps</td></tr><tr><td>500 users</td><td>2 vCPU · 4 GB · 250 Mbps</td><td>8 vCPU · 16 GB · 10 Gbps</td></tr></tbody></table></div>
+      <p class="note">The recommendation is worked out for the worst case: every user connected, up to 10 users sending 3 MB photos at once, voice and positions still running. Load tests: 100 users (p95 0.5 s), 250 users (3.5 s), 500 users (14.4 s); all passed.</p>
+    </section>
+
+    <section id="packages" class="panel">
+      <h2><span>07</span> Packages // Call for Price</h2>
+      <p class="lead">Prices depend on the number of users, the add-ons and the server you need. No price is listed on this page: ask for a quote or book a demo.</p>
+      <div class="tiers"><article class="reveal"><h3>Core</h3><div class="price">Call for price</div><ul><li>Tactical map, markers, zones</li><li>Chat, photos, files up to 10 MB</li><li>Shared missions, SOS, operator</li><li>Device security</li></ul><a class="btn" href="#contact" data-need="Call for price" data-pack="Core">Call for price</a></article><article class="reveal pick"><h3>Core + Add-ons</h3><div class="price">Call for price</div><ul><li>The whole core system</li><li>Pick from 6 add-ons: Offline Navigation, 3D Terrain, Tactical AR, PTT, Streaming, Operation Report</li><li>Fitted to your mission</li></ul><a class="btn hot" href="#contact" data-need="Call for price" data-pack="Core + Add-ons">Call for price</a></article><article class="reveal"><h3>Server and licence</h3><div class="price">Call for price</div><ul><li>Windows or Linux relay server</li><li>Tiers from 5 to 500 users</li><li>One licence per computer, installation help</li></ul><a class="btn" href="#contact" data-need="Call for price" data-pack="Server and licence">Call for price</a></article><article class="reveal"><h3>Live demo</h3><div class="price">By appointment</div><ul><li>A walk through the features with your team</li><li>Try your own data and scenarios</li><li>Talk through your server needs</li></ul><a class="btn" href="#contact" data-need="Call for demo" data-pack="Live demo">Call for demo</a></article></div>
+    </section>
+
+    <section id="faq" class="panel">
+      <h2><span>08</span> Frequently Asked Questions</h2>
+      <details class="reveal"><summary>Can the server read our messages?</summary><p>No. All data is encrypted on the device with a team key that is never sent to the server. The server only passes packets on and sees IP addresses, times and packet sizes.</p></details><details class="reveal"><summary>Is internet needed?</summary><p>Messages between members go through the relay server, so a network path to it is needed, which can be a local network. Maps, routes and terrain work offline from data already stored on the device.</p></details><details class="reveal"><summary>Are DTED, road and map data included?</summary><p>No. DTED data and road layers (SHP, GeoJSON, .osm.pbf) are prepared by the user. Online basemaps need internet unless they were saved for offline mode.</p></details><details class="reveal"><summary>Is there an iOS or Linux desktop version?</summary><p>The app runs on Android 10+ and Windows 10/11. Linux is for the server only. The AR camera and stream sending are Android only.</p></details><details class="reveal"><summary>How does the server licence work?</summary><p>The customer runs a command to get the computer&#x27;s hardware ID, sends it to us, and gets back one line, the licence. It binds one computer and a user limit. Moving the server means a new licence from the new hardware ID.</p></details><details class="reveal"><summary>Is there a download on this site?</summary><p>No. The app and the server are handed over after a quote or demo is agreed.</p></details>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2><span>09</span> Contact // Price and Demo</h2>
+      <p class="lead">Fill in this short form. Your request goes out by email or WhatsApp.</p>
+      <p class="warn" id="contact-warn" hidden>Contact is not set. Fill in an email or WhatsApp number in contact.js before the site is published.</p>
+      <form id="request">
+        <div class="row">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Organisation<input name="org" autocomplete="organization"></label>
+        </div>
+        <div class="row">
+          <label>Email or WhatsApp number<input name="reach" required></label>
+          <label>Expected number of users<input name="users" inputmode="numeric"></label>
+        </div>
+        <label>Request<select name="need" id="need"><option>Call for demo</option><option>Call for price</option></select></label>
+        <label>Message (optional)<textarea name="message" id="message"></textarea></label>
+        <div class="actions" style="margin-top:0"><button class="btn hot" type="submit">Send request</button></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>VOXGRID · ENCRYPTED TEAM COMMS · © 2026<br><span style="letter-spacing:0">Map © Esri, Maxar, Earthstar Geographics, OpenStreetMap contributors.</span></footer>
+
+  <dialog id="lightbox"><img alt=""><form method="dialog"><button>✕</button></form></dialog>
+  <script src="contact.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
